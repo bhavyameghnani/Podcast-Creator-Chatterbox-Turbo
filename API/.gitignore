@@ -1,0 +1,104 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ===============================
+# Virtual Environments
+# ===============================
+.env
+.venv
+venv/
+ENV/
+env/
+env.bak/
+venv.bak/
+
+# ===============================
+# Packaging / Distribution
+# ===============================
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# ===============================
+# Installer logs
+# ===============================
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ===============================
+# Unit test / coverage
+# ===============================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+
+# ===============================
+# Jupyter Notebook
+# ===============================
+.ipynb_checkpoints
+
+# ===============================
+# PyCharm / VSCode / IDEs
+# ===============================
+.idea/
+.vscode/
+*.iml
+
+# ===============================
+# OS files
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Logs
+# ===============================
+*.log
+
+# ===============================
+# Environment / Secrets
+# ===============================
+.env.*
+*.env
+*.key
+*.pem
+
+# ===============================
+# SQLite / Local DBs
+# ===============================
+*.sqlite3
+*.db
+
+# ===============================
+# Model / Data files (ML)
+# ===============================
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+data/
+datasets/
+
+# ===============================
+# Cache / Temp
+# ===============================
+.cache/
+tmp/
+temp/
+
+chatterbox/
